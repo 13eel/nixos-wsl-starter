@@ -19,7 +19,6 @@
     git
     git-crypt
     htop
-    # jujutsu
     jq
     killall
     mosh
@@ -144,7 +143,7 @@ in {
         navigate = true;
       };
       userEmail = "the.beel.616@gmail.com"; # FIXME: set your git email
-      userName = "BeeL"; #FIXME: set your git username
+      userName = "13eel"; #FIXME: set your git username
       extraConfig = {
         # FIXME: uncomment the next lines if you want to be able to clone private https repos
         # url = {
@@ -171,8 +170,6 @@ in {
     # FIXME: This is my fish config - you can fiddle with it if you want
     fish = {
       enable = true;
-      # FIXME: run 'scoop install win32yank' on Windows, then add this line with your Windows username to the bottom of interactiveShellInit
-      # fish_add_path --append /mnt/c/Users/<Your Windows Username>/scoop/apps/win32yank/0.1.1
       interactiveShellInit = ''
         ${pkgs.any-nix-shell}/bin/any-nix-shell fish --info-right | source
 
@@ -185,6 +182,7 @@ in {
           + "/extras/kanagawa.fish")}
 
         set -U fish_greeting
+
         fish_add_path --append /mnt/c/Users/thebe/scoop/apps/win32yank/0.1.1
       '';
       functions = {

@@ -36,9 +36,9 @@
     # FIXME: add your own hashed password
     # hashedPassword = "";
     # FIXME: add your own ssh public key
-    # openssh.authorizedKeys.keys = [
-    #   "ssh-rsa ..."
-    # ];
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDOPLPPfRq/+3+PHSzkT6/npD4oWW5bjEWmmxMdQVj1Z the.beel.616@gmail.com"
+    ];
   };
 
   home-manager.users.${username} = {
