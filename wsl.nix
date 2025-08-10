@@ -7,12 +7,10 @@
   inputs,
   ...
 }: {
-  # FIXME: change to your tz! look it up with "timedatectl list-timezones"
   time.timeZone = "Europe/Rome";
 
   networking.hostName = "${hostname}";
 
-  # FIXME: change your shell here if you don't want fish
   programs.fish.enable = true;
   environment.pathsToLink = ["/share/fish"];
   environment.shells = [pkgs.fish];
@@ -21,12 +19,10 @@
 
   security.sudo.wheelNeedsPassword = false;
 
-  # FIXME: uncomment the next line to enable SSH
   services.openssh.enable = true;
 
   users.users.${username} = {
     isNormalUser = true;
-    # FIXME: change your shell here if you don't want fish
     shell = pkgs.fish;
     extraGroups = [
       "wheel"
@@ -35,7 +31,6 @@
     ];
     # FIXME: add your own hashed password
     # hashedPassword = "";
-    # FIXME: add your own ssh public key
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDOPLPPfRq/+3+PHSzkT6/npD4oWW5bjEWmmxMdQVj1Z the.beel.616@gmail.com"
     ];
