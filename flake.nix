@@ -28,6 +28,7 @@
           allowUnfree = true;
           permittedInsecurePackages = [
             # FIXME:: add any insecure packages you absolutely need here
+            "jujutsu-0.23.0"
           ];
         };
 
